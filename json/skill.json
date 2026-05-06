@@ -1,0 +1,122 @@
+[
+    {
+        "icon": "/html5.svg",
+        "skill": "HTML",
+        "experiance": "2 plus Years"
+    },
+    {
+        "icon": "/css3.svg",
+        "skill": "css",
+        "experiance": "2 plus Years"
+    },
+    {
+        "icon": "/js.svg",
+        "skill": "Javascript",
+        "experiance": "2 plus Years"
+    },
+    {
+        "icon": "/nodeJs.svg",
+        "skill": "Node js",
+        "experiance": "2 plus Years"
+    },
+    {
+        "icon": "/express.svg",
+        "skill": "Express js",
+        "experiance": "2 plus Years"
+    },
+    {
+        "icon": "/mongoDb.svg",
+        "skill": "Mongo DB",
+        "experiance": "1.5 Plus Years"
+    },
+    {
+        "icon": "/postgresql.svg",
+        "skill": "Psql",
+        "experiance": "6 plus months"
+    },
+    {
+        "icon": "/react.svg",
+        "skill": "React js",
+        "experiance": "2 plus Years"
+    },
+    {
+        "icon": "/next.svg",
+        "skill": "Next js",
+        "experiance": "1.3 plus Years"
+    },
+    {
+        "icon": "/gitHub.svg",
+        "skill": "Gitub",
+        "experiance": "1.5 Plus Years"
+    },
+    {
+        "icon": "/gitLab.svg",
+        "skill": "GitLab",
+        "experiance": "1.3 plus Years"
+    },
+    {
+        "icon": "/ejs.svg",
+        "skill": "EJS",
+        "experiance": "Less 8 Months"
+    },
+    {
+        "icon": "/jwt.svg",
+        "skill": "JWT Auth",
+        "experiance": "1.5 plus Years"
+    },
+    {
+        "icon": "/mvc.svg",
+        "skill": "MVC",
+        "experiance": "2 plus Years"
+    },
+    {
+        "icon": "/restApi.svg",
+        "skill": "Rest api",
+        "experiance": "2 plus Years"
+    },
+    {
+        "icon": "/bootstrap.svg",
+        "skill": "Bootstrap",
+        "experiance": "1 Plus Years"
+    },
+    {
+        "icon": "/mui.svg",
+        "skill": "Mui",
+        "experiance": "1 Plus Years"
+    },
+    {
+        "icon": "/tailwind.svg",
+        "skill": "Tailwind",
+        "experiance": "1 Plus Years"
+    },
+    {
+        "icon": "/vsCode.svg",
+        "skill": "Vs Code",
+        "experiance": "2 plus Years"
+    },
+    {
+        "icon": "/postman.svg",
+        "skill": "Postman",
+        "experiance": "1 plus Years"
+    },
+    {
+        "icon": "/thunderClient.svg",
+        "skill": "Thunder Client",
+        "experiance": "2 plus Years"
+    },
+    {
+        "icon": "/redux.svg",
+        "skill": "Redux",
+        "experiance": "2 plus Years"
+    },
+    {
+        "icon": "/vercel2.svg",
+        "skill": "Vercel",
+        "experiance": "2 plus Years"
+    },
+    {
+        "icon": "/hosting.svg",
+        "skill": "Render",
+        "experiance": "less 2 Months"
+    }
+]
