@@ -29,3 +29,28 @@ body {
   background-clip: text;
   color: transparent;
 }
+
+@keyframes careerWavePulse {
+  0% {
+    r: 9px;
+    stroke-opacity: 0.95;
+    stroke-width: 2.5px;
+  }
+  100% {
+    r: 34px;
+    stroke-opacity: 0;
+    stroke-width: 0.75px;
+  }
+}
+
+.career-wave-ring {
+  animation: careerWavePulse 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.career-wave-delay-1 {
+  animation-delay: 0.8s;
+}
+
+.career-wave-delay-2 {
+  animation-delay: 1.6s;
+}

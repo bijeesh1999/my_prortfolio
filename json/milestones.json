@@ -1,0 +1,46 @@
+
+
+[
+  {
+    "age": 15,
+    "careerYear": 1,
+    "title": "10th",
+    "status": "Completed",
+    "description": "Secondary school education completed."
+  },
+  {
+    "age": 17,
+    "careerYear": 3,
+    "title": "12th",
+    "status": "Completed",
+    "description": "Higher secondary education completed."
+  },
+  {
+    "age": 21,
+    "careerYear": 7,
+    "title": "Diploma",
+    "status": "Completed",
+    "description": "Diploma completed."
+  },
+  {
+    "age": 23,
+    "careerYear": 9,
+    "title": "Software Intern",
+    "status": "Completed",
+    "description": "Started professional software engineering journey."
+  },
+  {
+    "age": 26,
+    "careerYear": 12,
+    "title": "Software Developer",
+    "status": "Completed",
+    "description": "Building scalable full-stack web applications."
+  },
+  {
+    "age": 27,
+    "careerYear": 13,
+    "title": "B.Tech CSE",
+    "status": "In Progress",
+    "description": "Bachelor of Technology in Computer Science & Engineering."
+  }
+]

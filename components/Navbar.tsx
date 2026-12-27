@@ -3,7 +3,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
-    const navItems = ['About', 'Skills', 'Projects', 'Contact'];
+    const navItems = ['About', 'Skills', 'Projects', 'Career', 'Contact'];
 
     return (
         <nav className="fixed top-0 left-0 w-full z-50 bg-black/50 backdrop-blur-md border-b border-white/10">

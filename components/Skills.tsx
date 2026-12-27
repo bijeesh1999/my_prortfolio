@@ -6,15 +6,6 @@ import skills from "../json/skill.json"
 
 gsap.registerPlugin(ScrollTrigger);
 
-// const skills = [
-//     "React", "Next.js", "TypeScript", "Tailwind CSS",
-//     "GSAP", "Three.js", "Node.js", "GraphQL",
-//     "PostgreSQL", "AWS", "Figma", "Git",
-//     "Docker", "Kubernetes", "Redis", "MongoDB",
-//     "Python", "Django", "FastAPI", "TensorFlow",
-//     "Rust", "WebAssembly", "CI/CD", "Jest"
-// ];
-
 export default function Skills() {
     const sectionRef = useRef(null);
 
